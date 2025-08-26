@@ -1,0 +1,16 @@
+			h1 {text-align: center ;
+	           color: red}	
+	       table {height: 100px ; 
+	       	      width: 100px ;border-style:solid ;border-color: rgba(10, 120, 10, 1.0);}
+	       p {font-style: italic;font-size: 18pt;
+	          color: blue;}
+           body {background-color: rgba(10, 120, 10, .70);}
+           th{color: blue;}
+           .photos{
+
+           		width: 400px;height: 400px;
+           }
+	#font{font-style: underlined;font-family: serif;
+
+
+	}
